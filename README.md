@@ -57,17 +57,6 @@ This demonstrates how layered security controls strengthen web application prote
 
 ---
 
-## Skills Demonstrated
-
-* Web security testing
-* Vulnerability assessment
-* Risk analysis
-* Log interpretation
-* Security control validation
-* Lab environment configuration
-
----
-
 ## Disclaimer
 
 All experiments were conducted in a controlled environment strictly for educational and research purposes.
